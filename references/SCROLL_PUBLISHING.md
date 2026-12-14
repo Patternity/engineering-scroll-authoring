@@ -1,0 +1,5 @@
+# Publish an EngiScroll revision
+
+Validate the approved source-only package against the exact manifest convention and review redistribution rights. For a new release update its own version as appropriate, preserve the stable ID, and sign every relevant author and registry commit with your existing OpenPGP key. Keep past revisions available and document substantiated changes. For current signed workflows and organization delegation, follow the [existing publishing guide](PUBLISHING_GUIDE.md).
+
+Submit the exact Git revision and package root through the registry procedure only when authorized. Never self-approve on behalf of an external contributor. A failed validation should lead to a corrected revision followed by exact-head moderation.

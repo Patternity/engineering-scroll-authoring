@@ -2,9 +2,9 @@
   "$schema": "https://patternity.github.io/engiscrolls/schemas/manifest/2.0.0/schema.json",
   "schemaVersion": "2.0.0",
   "id": "engineering-scroll-authoring",
-  "version": "1.1.0",
-  "title": "EngiScroll Authoring",
-  "description": "Turn engineering work into portable, inspectable and verifiable EngiScroll packages.",
+  "version": "2.0.0",
+  "title": "EngiScroll Onboarding",
+  "description": "Discover, verify, reuse, apply, author and publish EngiScrolls with clear GitHub and user authorization boundaries.",
   "authors": [
     "Patternity"
   ],
@@ -36,11 +36,22 @@
   "cover": "assets/cover.svg",
   "inputs": "inputs.schema.json",
   "resources": [
-    "references/SPECIFICATION_GUIDE.md",
-    "references/KNOWLEDGE_EXTRACTION.md",
+    "references/ATTRIBUTION.md",
+    "references/AUTHORING.md",
+    "references/DISCOVERY.md",
     "references/EVIDENCE_GUIDE.md",
-    "references/SECURITY_GUIDE.md",
+    "references/EXECUTION.md",
+    "references/FEEDBACK.md",
+    "references/KNOWLEDGE_EXTRACTION.md",
+    "references/LOCAL_STORAGE.md",
+    "references/PREFERENCES.md",
+    "references/PROJECT_PUBLISHING.md",
     "references/PUBLISHING_GUIDE.md",
+    "references/SCROLL_PUBLISHING.md",
+    "references/SECURITY.md",
+    "references/SECURITY_GUIDE.md",
+    "references/SPECIFICATION_GUIDE.md",
+    "references/VERIFICATION.md",
     "templates/HANDOFF.md",
     "templates/REPORT.md"
   ]

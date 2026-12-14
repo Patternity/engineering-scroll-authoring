@@ -10,19 +10,21 @@
     "any"
   ],
   "agentCapabilities": [
-    "Read scoped engineering materials",
-    "Write the package in an authorized workspace",
-    "Run reviewed local verification commands when authorized"
+    "Read authorized files and verify SHA-256",
+    "Use scoped network and local staging when permitted",
+    "Interpret relevant instructions without granting additional authorization"
   ],
   "tools": [
     {
       "name": "Node.js",
-      "necessity": "required",
-      "version": "22 or compatible Node.js 20.19+"
+      "necessity": "conditional",
+      "version": "22 or compatible Node.js 20.19+",
+      "condition": "When using the official local helper or package validator"
     },
     {
       "name": "npm",
-      "necessity": "required"
+      "necessity": "conditional",
+      "condition": "When using the official local helper or package validator"
     },
     {
       "name": "Git and GnuPG",
@@ -35,7 +37,7 @@
     }
   ],
   "network": "optional",
-  "networkNotes": "Read official EngiScrolls and Agent Skills documents, or to obtain a reviewed validator checkout and dependencies. Publication needs separate operator authorization.",
+  "networkNotes": "HTTPS for discovery and first acquisition or publication. Previously verified packages support explicit offline use. GitHub writes require separate authorization.",
   "inputs": [
     "Engineering evidence or task scope",
     "Authorized read and write locations",

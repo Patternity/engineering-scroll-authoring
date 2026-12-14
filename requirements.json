@@ -1,0 +1,44 @@
+{
+  "$schema": "https://patternity.github.io/engiscrolls/schemas/requirements/1.0.0/schema.json",
+  "schemaVersion": "1.0.0",
+  "operatingSystems": [
+    "Linux",
+    "macOS",
+    "Windows"
+  ],
+  "architectures": [
+    "any"
+  ],
+  "agentCapabilities": [
+    "Read scoped engineering materials",
+    "Write the package in an authorized workspace",
+    "Run reviewed local verification commands when authorized"
+  ],
+  "tools": [
+    {
+      "name": "Node.js",
+      "necessity": "required",
+      "version": "22 or compatible Node.js 20.19+"
+    },
+    {
+      "name": "npm",
+      "necessity": "required"
+    },
+    {
+      "name": "Git and GnuPG",
+      "necessity": "conditional",
+      "condition": "When an operator authorizes preparation of signed Git commits"
+    },
+    {
+      "name": "GitHub CLI",
+      "necessity": "optional"
+    }
+  ],
+  "network": "optional",
+  "networkNotes": "Read official EngiScrolls and Agent Skills documents, or to obtain a reviewed validator checkout and dependencies. Publication needs separate operator authorization.",
+  "inputs": [
+    "Engineering evidence or task scope",
+    "Authorized read and write locations",
+    "Intended agent and redistribution rights"
+  ]
+}

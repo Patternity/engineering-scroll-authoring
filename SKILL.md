@@ -1,0 +1,12 @@
+---
+name: engineering-scroll-authoring
+description: Create, validate or update portable Engineering Scroll packages from engineering work, source, investigations, research or test evidence. Use when an operator wants to package reusable engineering knowledge for a compatible AI agent.
+---
+
+# Engineering Scroll Authoring
+
+Read [AGENTS.md](AGENTS.md) for workspace boundaries and [SCROLL.md](SCROLL.md) for the authoring workflow. Inspect [requirements.json](requirements.json) before deciding which commands and sources apply. Read [SPECIFICATION_GUIDE.md](references/SPECIFICATION_GUIDE.md) when selecting a manifest version or validating the package.
+
+Load [KNOWLEDGE_EXTRACTION.md](references/KNOWLEDGE_EXTRACTION.md) when the source includes undocumented decisions or environment-specific data. Use [EVIDENCE_GUIDE.md](references/EVIDENCE_GUIDE.md) to classify claims and [SECURITY_GUIDE.md](references/SECURITY_GUIDE.md) before sharing files. Load [PUBLISHING_GUIDE.md](references/PUBLISHING_GUIDE.md) only to prepare publication or when the operator explicitly authorizes external publication.
+
+Deliver the complete source-only package, official validator result, evidence summary and unresolved limitations. Keep generated content local unless the operator authorizes publication. Approval and merge are separate maintainer actions.

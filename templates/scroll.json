@@ -1,0 +1,36 @@
+{
+  "$schema": "https://patternity.github.io/engiscrolls/schemas/manifest/2.0.0/schema.json",
+  "schemaVersion": "2.0.0",
+  "id": "example-scroll",
+  "version": "1.0.0",
+  "title": "Example Scroll",
+  "description": "Replace this description with the concrete engineering goal.",
+  "authors": [
+    "Replace with the package author"
+  ],
+  "license": "MIT",
+  "type": "Implementation",
+  "categories": [
+    "Developer Tools",
+    "Artificial Intelligence"
+  ],
+  "tags": [
+    "agent-skills",
+    "documentation",
+    "engineering",
+    "knowledge-reuse"
+  ],
+  "difficulty": "Intermediate",
+  "compatibility": [
+    "Agent Skills 1.0 format conventions",
+    "Agents with local file inspection and editing"
+  ],
+  "maturity": "Experimental",
+  "entrypoints": {
+    "skill": "SKILL.md",
+    "scroll": "SCROLL.md",
+    "agents": "AGENTS.md",
+    "readme": "README.md"
+  },
+  "requirements": "requirements.json"
+}

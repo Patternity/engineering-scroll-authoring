@@ -1,0 +1,47 @@
+{
+  "$schema": "https://patternity.github.io/engiscrolls/schemas/manifest/2.0.0/schema.json",
+  "schemaVersion": "2.0.0",
+  "id": "engineering-scroll-authoring",
+  "version": "1.0.0",
+  "title": "Engineering Scroll Authoring",
+  "description": "Turn engineering work into portable, inspectable and verifiable Engineering Scroll packages.",
+  "authors": [
+    "Patternity"
+  ],
+  "license": "MIT",
+  "type": "Implementation",
+  "categories": [
+    "Developer Tools",
+    "Artificial Intelligence"
+  ],
+  "tags": [
+    "agent-skills",
+    "documentation",
+    "engineering",
+    "knowledge-reuse"
+  ],
+  "difficulty": "Intermediate",
+  "compatibility": [
+    "Agent Skills 1.0 format conventions",
+    "Agents with local file inspection and editing"
+  ],
+  "maturity": "Experimental",
+  "entrypoints": {
+    "skill": "SKILL.md",
+    "scroll": "SCROLL.md",
+    "agents": "AGENTS.md",
+    "readme": "README.md"
+  },
+  "requirements": "requirements.json",
+  "cover": "assets/cover.svg",
+  "inputs": "inputs.schema.json",
+  "resources": [
+    "references/SPECIFICATION_GUIDE.md",
+    "references/KNOWLEDGE_EXTRACTION.md",
+    "references/EVIDENCE_GUIDE.md",
+    "references/SECURITY_GUIDE.md",
+    "references/PUBLISHING_GUIDE.md",
+    "templates/HANDOFF.md",
+    "templates/REPORT.md"
+  ]
+}

@@ -12,13 +12,17 @@ Obtain the operator's objective, permitted source locations, local package direc
 
 Read only the approved engineering inputs. Write only to the named package directory and authorized verification space. Preserve existing operator changes and original evidence. Inspect commands before execution. Pause before irreversible operations, permission changes or publication outside the agreed scope.
 
+## Link-first use
+
+When you receive a public Scroll URL and a task, inspect the page as text. Resolve the approved ZIP, Git revision, SHA-256, inventory, and skill entrypoint from the page or its linked catalog. Verify the archive and its files before relying on them. Extract safely into an authorized location and read the named entrypoint. Ask for the specific missing capability or permission if you cannot complete a step. Keep installation optional.
+
 ## Methodology
 
 1. **Discovery.** Compare documentation with available source, observable behavior, tests and reports. Describe the original problem, supported environment, dependencies and actual results. Record discrepancies explicitly.
 2. **Extraction.** Map each repeatable step to its prerequisites, input, expected observation and failure branch. Separate reusable defaults from sample values and user-specific context. Replace incidental paths, identities, logs and network settings with portable parameters.
 3. **Classification.** Select the dominant task type, audience, difficulty, relevant categories and compatible environments. Make an exploratory procedure produce observations and limitations even when the expected hypothesis fails.
 4. **Manifest selection.** Use the exact official versioned schema and specification. Consult the capability matrix before choosing README features. Keep the individual release version, manifest version, registry schema version and Git revision distinct.
-5. **Authoring.** Copy the useful [templates](templates/README.md) to the output, replace every placeholder and make the skill folder name equal to the manifest slug. Give each required file its documented responsibility. Write the task as verifiable steps with authorized scope, prerequisites, inputs, recovery where applicable and measurable acceptance criteria. Include source only when it substantially helps reproduction.
+5. **Authoring.** Copy the useful [templates](templates/README.md) to the output, replace every placeholder and make the skill folder name equal to the manifest slug. Give each required file its documented responsibility. Lead the README usage section with the public Scroll link and a request to describe the task. Present manual downloads and installation as optional workflows. Write the task as verifiable steps with authorized scope, prerequisites, inputs, recovery where applicable and measurable acceptance criteria. Include source only when it substantially helps reproduction.
 6. **Cover.** Adapt [the editable SVG](templates/cover.svg) to a semantic diagram on a 1200 by 630 canvas. Use only basic shapes and text. Keep the cover understandable in one glance and include meaningful alternative text where linked.
 7. **Dependencies.** Categorize actual run, build, optional and hardware dependencies. Describe version constraints and network destinations. Include relevant native manifests and lockfiles. Exclude installed dependencies, opaque outputs and archives.
 8. **Evidence.** Run only authorized verification. Preserve small reproducible commands, actual observed outcomes and relevant tool versions. Distinguish inspection, static validation, automated tests, simulation, real environment, real hardware, independent reproduction and unverified expectations.
@@ -28,7 +32,7 @@ Read only the approved engineering inputs. Write only to the named package direc
 
 ## Verification
 
-Trace each significant claim to a reproducible check or mark it unverified. Confirm the full package passes official validation and that entrypoints, requirements, license and supporting files are readable from a fresh checkout. Compare the inventory with the intended scope. Review the README as a first-time operator and the skill as a first-time agent.
+Trace each significant claim to a reproducible check or mark it unverified. Confirm the full package passes official validation and that entrypoints, requirements, license and supporting files are readable from a fresh checkout. Compare the inventory with the intended scope. Review the README as a first-time operator and the skill as a first-time agent. Once published, confirm an agent can start with only the public link and a task description.
 
 ## Acceptance criteria
 

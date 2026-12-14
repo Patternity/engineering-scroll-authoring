@@ -6,7 +6,11 @@ Turn engineering work into a complete, reusable package that another agent can i
 
 ## Use with an agent
 
-Download the reviewed package, verify its checksum, and give your agent access to the package and the engineering inputs you choose. Ask it to read [SKILL.md](SKILL.md) and prepare a local Engineering Scroll. Provide an output location, scope and redistribution constraints. You can optionally install the folder as an Agent Skill after reviewing it. See [the publishing guide](references/PUBLISHING_GUIDE.md) for validated distribution and the contribution process.
+Share the [Engineering Scroll Authoring link](https://patternity.github.io/engiscrolls/scroll/249921293/engineering-scroll-authoring/) with your agent and describe your task. Include the engineering inputs it may use, where to put the result, and any limits on sharing.
+
+The agent uses the link to find the approved package, check its integrity, and read the skill within your authorized scope. If it cannot do a step, it can ask for that specific help.
+
+For offline use, you can download and verify the package manually or explicitly install it as an Agent Skill. See the [publishing guide](references/PUBLISHING_GUIDE.md) for registry contributions.
 
 | Input | Output |
 | --- | --- |

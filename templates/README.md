@@ -4,4 +4,6 @@ Copy the relevant files into a separate directory and replace all example values
 
 ## Use with an agent
 
-Once the package is published, share its public Scroll link with your agent and describe your task. Tell it which inputs and operations you authorize. The agent should retrieve and verify the approved package, then follow its skill entrypoint. Before publication, use the reviewed local package. Manual download and installation are optional.
+Once published, open the public Scroll page and select **Copy for Agent**. Paste into your AI agent and describe your task. Tell it which inputs and operations you authorize. Use **Copy Link** to share the public Scroll URL instead. The agent should verify the approved package and follow its skill entrypoint.
+
+Use the reviewed local package before publication. **Download Package** is available for offline use, and **View Source** opens the approved Git revision. Skill installation is optional.

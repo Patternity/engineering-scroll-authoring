@@ -5,7 +5,7 @@ description: Create, validate or update portable Engineering Scroll packages fro
 
 # Engineering Scroll Authoring
 
-Start with the public Scroll link and the operator’s task. When fetching the package, use the approved revision and verify the archive and inventory within authorized scope. Keep manual downloads and installation optional.
+Start with the **Copy for Agent** text or the public Scroll link from **Copy Link**, together with the operator’s task. When fetching the package, use the approved revision and verify the archive and inventory within authorized scope. Keep manual downloads and installation optional.
 
 Read [AGENTS.md](AGENTS.md) for workspace boundaries and [SCROLL.md](SCROLL.md) for the authoring workflow. Inspect [requirements.json](requirements.json) before deciding which commands and sources apply. Read [SPECIFICATION_GUIDE.md](references/SPECIFICATION_GUIDE.md) when selecting a manifest version or validating the package.
 

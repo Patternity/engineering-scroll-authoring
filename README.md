@@ -6,11 +6,9 @@ Turn engineering work into a complete, reusable package that another agent can i
 
 ## Use with an agent
 
-Share the [Engineering Scroll Authoring link](https://patternity.github.io/engiscrolls/scroll/249921293/engineering-scroll-authoring/) with your agent and describe your task. Include the engineering inputs it may use, where to put the result, and any limits on sharing.
+Open [Engineering Scroll Authoring](https://patternity.github.io/engiscrolls/scroll/249921293/engineering-scroll-authoring/) and select **Copy for Agent**. Paste into your AI agent and describe your task. Include the engineering inputs it may use, where to put the result, and any limits on sharing.
 
-The agent uses the link to find the approved package, check its integrity, and read the skill within your authorized scope. If it cannot do a step, it can ask for that specific help.
-
-For offline use, you can download and verify the package manually or explicitly install it as an Agent Skill. See the [publishing guide](references/PUBLISHING_GUIDE.md) for registry contributions.
+Use **Copy Link** to share the public Scroll URL instead. With either option, the agent can find and verify the approved package before opening the skill within your authorized scope. For offline use, select **Download Package**. **View Source** opens the approved Git revision. Skill installation is optional. See the [publishing guide](references/PUBLISHING_GUIDE.md) for registry contributions.
 
 | Input | Output |
 | --- | --- |

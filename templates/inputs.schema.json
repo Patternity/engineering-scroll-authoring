@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "EngiScroll Authoring task inputs",
+  "title": "EngiScroll authoring workflow inputs",
   "type": "object",
   "additionalProperties": false,
   "required": [

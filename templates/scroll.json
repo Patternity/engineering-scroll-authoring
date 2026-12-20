@@ -1,6 +1,6 @@
 {
-  "$schema": "https://patternity.github.io/engiscrolls/schemas/manifest/2.0.0/schema.json",
-  "schemaVersion": "2.0.0",
+  "$schema": "https://patternity.github.io/engiscrolls/schemas/manifest/2.1.0/schema.json",
+  "schemaVersion": "2.1.0",
   "id": "example-scroll",
   "version": "1.0.0",
   "title": "Example Scroll",
@@ -32,5 +32,7 @@
     "agents": "AGENTS.md",
     "readme": "README.md"
   },
-  "requirements": "requirements.json"
+  "requirements": "requirements.json",
+  "audience": "general",
+  "authorship": "human"
 }

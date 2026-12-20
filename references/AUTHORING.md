@@ -47,3 +47,6 @@ When a verification step is unsafe or blocked, retain the original sources and r
 ## Known limitations
 
 Packaging cannot turn an undocumented observation into a reproducible procedure. Runtime compatibility, hardware effects and independent reproduction require separate checks. Source-level validation does not establish that running third-party instructions is safe.
+
+With a 2.1.0 manifest, replace the template audience and authorship with the
+actual values and apply the repository naming in [Agent publication](AGENT_PUBLICATION.md).

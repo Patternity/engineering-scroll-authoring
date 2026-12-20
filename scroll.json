@@ -2,7 +2,7 @@
   "$schema": "https://patternity.github.io/engiscrolls/schemas/manifest/2.0.0/schema.json",
   "schemaVersion": "2.0.0",
   "id": "engineering-scroll-authoring",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "title": "EngiScroll Onboarding",
   "description": "Discover, verify, reuse, apply, author and publish EngiScrolls with clear GitHub and user authorization boundaries.",
   "authors": [
@@ -36,6 +36,7 @@
   "cover": "assets/cover.svg",
   "inputs": "inputs.schema.json",
   "resources": [
+    "references/AGENT_PUBLICATION.md",
     "references/ATTRIBUTION.md",
     "references/AUTHORING.md",
     "references/DISCOVERY.md",

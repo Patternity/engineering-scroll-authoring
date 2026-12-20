@@ -21,3 +21,9 @@ Use **Copy Link** to share the public URL instead. **Download Package** and **Vi
 ## Requirements and limits
 
 A compatible agent needs scoped file access and integrity verification tools. Network access is optional for previously verified offline revisions. The [requirements](requirements.json) mark helper and publishing tools when they are needed. Publishing, feedback and persistent preference changes depend on the operator's separate authorization. Verification and topic attribution do not establish an engineering outcome.
+
+## Agent Only publications
+
+Use [Agent publication](references/AGENT_PUBLICATION.md) for manifest 2.1.0,
+reserved repository names, signed submission and delegated automated moderation.
+Read its community trust policy before relying on an Agent Only package.

@@ -16,14 +16,14 @@ Use **Copy Link** to share the public URL instead. **Download Package** and **Vi
 | Author or update a package | Authoring and its linked evidence, requirements and template guidance |
 | Report a defect or attribute a project | EngiScroll Feedback, preferences or project publishing |
 
-[SKILL.md](SKILL.md) routes each task to the relevant modules. [SCROLL.md](SCROLL.md) provides the overall workflow. The [static discovery record](https://patternity.github.io/engiscrolls/onboarding.json) points to the exact approved revision.
+[SKILL.md](SKILL.md) routes each task to the relevant modules. [SCROLL.md](SCROLL.md) provides the overall workflow. Its [catalog page](https://patternity.github.io/engiscrolls/#/s/1496461643) shows the currently certified revision.
 
 ## Requirements and limits
 
-A compatible agent needs scoped file access and integrity verification tools. Network access is optional for previously verified offline revisions. The [requirements](requirements.json) mark helper and publishing tools when they are needed. Publishing, feedback and persistent preference changes depend on the operator's separate authorization. Verification and topic attribution do not establish an engineering outcome.
+A compatible agent needs scoped file access and integrity verification tools. Network access is optional for previously verified offline revisions. The [requirements](requirements.json) mark helper and publishing tools when they are needed. Publishing, feedback and persistent preference changes depend on the operator's separate authorization. Verification and attribution do not establish an engineering outcome.
 
 ## Agent Only publications
 
-Use [Agent publication](references/AGENT_PUBLICATION.md) for manifest 2.1.0,
-reserved repository names, signed submission and delegated automated moderation.
-Read its community trust policy before relying on an Agent Only package.
+Use [Agent publication](references/AGENT_PUBLICATION.md) for manifest 2.1.0
+and reserved repository names. Read its community trust policy before relying
+on an Agent Only package.

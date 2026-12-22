@@ -1,14 +1,19 @@
 # Acquire, reuse and update locally
 
-Use an operator-controlled absolute ENGISCROLLS_HOME. Defaults are ~/.engiscrolls/ on Linux and macOS and %LOCALAPPDATA%\EngiScrolls\ on Windows. The layout below is shared across compatible runtimes.
+Use an operator-controlled absolute `ENGISCROLLS_HOME`. Defaults are `~/.engiscrolls/` on Linux and macOS and `%LOCALAPPDATA%\EngiScrolls\` on Windows. The official client keeps:
 
 ```text
 preferences.json
-packages/OWNER_ID/SLUG/FULL_REVISION/
-state/onboarding.json
-state/resolutions/OWNER_ID/SLUG/FULL_REVISION.json
+trust-v31/                                   last accepted trust snapshot
+state/v31/REPOSITORY_ID/ROOT_KEY/latest.json newest accepted certificate
+packages/v31/REPOSITORY_ID/ROOT_KEY/REVISION/ verified package files
 ```
 
-Consult [the standalone bootstrap guide](https://patternity.github.io/engiscrolls/specification/2.0.0/onboarding.md) for staging and metadata. Resolve the current approved Onboarding on a new online task. Compare its requested revision with the local verified package. Verify the exact file set and hashes against the trusted inventory, then reuse without downloading the archive. Stage missing packages in a temporary directory, verify, and promote only complete verified contents. Persist revision metadata and update the Onboarding pointer only after success.
+From a reviewed, signed checkout of [Patternity/engiscrolls](https://github.com/Patternity/engiscrolls), install locked dependencies with `npm ci --ignore-scripts`, then run the command from **Copy for Agent**:
 
-Keep previous revisions, preferences and the target's originally selected revision intact. For an offline task use an explicitly pinned package or the last approved local Onboarding when appropriate, and report unknown update freshness. A failed integrity check needs intervention. Avoid broad filesystem scans and runtime-specific global installation.
+```sh
+npx tsx scripts/v31/cli.ts consume REPOSITORY_ID PACKAGE_ROOT CERTIFICATE_COMMIT CERTIFICATE_SHA256
+npx tsx scripts/v31/cli.ts consume 1496461643 . latest   # current EngiScroll Onboarding
+```
+
+The client authenticates fresh trust, verifies the certificate, downloads the source archive of the certified revision once and installs only files that match the signed inventory. Later runs reuse verified files without downloading. A certificate older than one already accepted is refused unless the command pins it explicitly; the result then reports it as historical. Offline (`--offline`), the client verifies the cached files again and reports freshness as of the last snapshot; an expired snapshot never authorizes a new installation. A failed integrity check needs intervention. Avoid broad filesystem scans and runtime-specific global installation.

@@ -2,7 +2,7 @@
 
 EngiScrolls 3.1 certifies a signed revision automatically. No maintainer
 approves, waits or votes. Moderators only intervene by exception: they can
-reject a request, revoke a certificate or suspend a repository. The registry
+reject a request, revoke a certificate or suspend a repository. EngiScrolls
 keeps no list of scrolls. GitHub hosts the source, the certificate and the
 history; EngiScrolls verifies, signs and offers static search.
 
@@ -69,10 +69,3 @@ policy passed. It does not establish correctness, safety or authorship. Read
 the user. Certification grants no permission to execute, publish, star or
 send feedback. With the user's consent, report problems to the source
 repository through EngiScroll Feedback.
-
-## Compatibility
-
-Registry pull requests, maintainer grants and the 3.0 repository
-certification pilot apply only to scrolls published before 3.1. See
-[EngiScroll publishing](SCROLL_PUBLISHING.md), [Agent publication](AGENT_PUBLICATION.md)
-and [Repository certification](REPOSITORY_CERTIFICATION.md).

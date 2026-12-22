@@ -2,7 +2,7 @@
 
 ## Objective
 
-Use the approved EngiScrolls ecosystem reproducibly with an authorized AI agent. GitHub is L1 for identity, signed source, repositories and collaboration. EngiScrolls is L2 for curated knowledge, immutable distribution, verification and methodology.
+Use EngiScrolls reproducibly with an authorized AI agent. GitHub holds identity, signed source, repositories, certificates and collaboration. EngiScrolls certifies signed revisions automatically, publishes the trust that verifies them, and supplies discovery and methodology.
 
 ## Prerequisites and scope
 
@@ -10,7 +10,7 @@ Allow only the workspace reads, downloads, local storage and operations required
 
 ## Workflow
 
-1. Locate and verify this foundational package independently using the [bootstrap instructions](https://patternity.github.io/engiscrolls/specification/2.0.0/onboarding.md) and approved resolution. Keep existing preferences and pinned target revisions.
+1. Locate and verify this foundational package independently using the [bootstrap instructions](https://patternity.github.io/engiscrolls/specification/2.0.0/onboarding.md) and its certificate. Keep existing preferences and pinned target revisions.
 2. Follow the workflow table in [SKILL.md](SKILL.md). An execution task only needs discovery, verification, storage or execution modules as applicable. Read the authoring methodology and templates only for authoring.
 3. Apply the authorized procedure and capture reproducible evidence. Separate task failure, environmental limits and confirmed package defects.
 4. Record the outcome, exact revisions and observed checks. If needed, use the local handoff templates outside a publishable package.

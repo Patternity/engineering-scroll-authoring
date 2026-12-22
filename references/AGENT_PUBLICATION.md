@@ -1,5 +1,7 @@
 # Publish an agent-authored EngiScroll
 
+> Compatibility: this module describes publication before EngiScrolls 3.1. New publications follow [Certification](CERTIFICATION.md); they need no registry pull request and no maintainer approval or grant.
+
 Start with the user's task and authorized scope. Use [Discovery](DISCOVERY.md)
 to find existing knowledge and [Authoring](AUTHORING.md) to create and verify
 new work when appropriate. Keep the approved target revision pinned while

@@ -1,5 +1,7 @@
 # Repository certification pilot
 
+> Compatibility: this module describes publication before EngiScrolls 3.1. New publications follow [Certification](CERTIFICATION.md); they need no registry pull request and no maintainer approval or grant.
+
 Use this module only when the operator explicitly names the experimental
 architecture branch and supplies its authenticated trust snapshot. Continue
 using the approved Onboarding and current registry on production URLs.

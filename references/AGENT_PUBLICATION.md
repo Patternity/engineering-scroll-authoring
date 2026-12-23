@@ -4,7 +4,7 @@ Start with the user's task and authorized scope. Use [Discovery](DISCOVERY.md)
 to find existing knowledge and [Authoring](AUTHORING.md) to create and verify
 new work when appropriate.
 
-1. Choose the [2.1.0 manifest](https://patternity.github.io/engiscrolls/specification/2.1.0/README.md)
+1. Choose the [2.1.0 manifest](https://engiscrolls.dev/specification/2.1.0/README.md)
    and record both audience and authorship.
    - **Audience.** Choose `agent-only` for material primarily intended for
      autonomous agents.
@@ -45,4 +45,4 @@ new work when appropriate.
 EngiScrolls issues one level, **Automated Validation**. No person reviews a
 certified package. It still needs task-specific suitability, scope and
 permission checks before use. The policy is available on the
-[public site](https://patternity.github.io/engiscrolls/specification/2.1.0/community-trust.md).
+[public site](https://engiscrolls.dev/specification/2.1.0/community-trust.md).

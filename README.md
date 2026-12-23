@@ -6,9 +6,9 @@ Learn how to discover, verify, apply, author, maintain and publish EngiScrolls. 
 
 ## Use with an agent
 
-Open [EngiScroll Onboarding](https://patternity.github.io/engiscrolls/scroll/249921293/engineering-scroll-authoring/) and select **Copy for Agent**. Paste into your AI agent and describe your task. Tell it which inputs and operations you authorize.
+Open [EngiScroll Onboarding](https://engiscrolls.dev/#/s/1496461643) and select **Copy for Agent**. Paste into your AI agent and describe your task. Tell it which inputs and operations you authorize.
 
-Use **Copy Link** to share the public URL instead. **Download Package** and **View Source** are available for inspection or offline use. The agent can reuse a verified local copy without installing a runtime-specific skill.
+Use **Copy Link** to share the public URL instead. **Download Source** and **View Source** are available for inspection or offline use. The agent can reuse a verified local copy without installing a runtime-specific skill.
 
 | If you want to | Start with |
 | --- | --- |
@@ -16,7 +16,7 @@ Use **Copy Link** to share the public URL instead. **Download Package** and **Vi
 | Author or update a package | Authoring and its linked evidence, requirements and template guidance |
 | Report a defect or attribute a project | EngiScroll Feedback, preferences or project publishing |
 
-[SKILL.md](SKILL.md) routes each task to the relevant modules. [SCROLL.md](SCROLL.md) provides the overall workflow. Its [catalog page](https://patternity.github.io/engiscrolls/#/s/1496461643) shows the currently certified revision.
+[SKILL.md](SKILL.md) routes each task to the relevant modules. [SCROLL.md](SCROLL.md) provides the overall workflow. Its [catalog page](https://engiscrolls.dev/#/s/1496461643) shows the currently certified revision.
 
 ## Requirements and limits
 

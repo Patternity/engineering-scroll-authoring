@@ -10,7 +10,7 @@ Allow only the workspace reads, downloads, local storage and operations required
 
 ## Workflow
 
-1. Locate and verify this foundational package independently using the [bootstrap instructions](https://patternity.github.io/engiscrolls/specification/2.0.0/onboarding.md) and its certificate. Keep existing preferences and pinned target revisions.
+1. Locate and verify this foundational package independently using the [bootstrap instructions](https://engiscrolls.dev/specification/2.0.0/onboarding.md) and its certificate. Keep existing preferences and pinned target revisions.
 2. Follow the workflow table in [SKILL.md](SKILL.md). An execution task only needs discovery, verification, storage or execution modules as applicable. Read the authoring methodology and templates only for authoring.
 3. Apply the authorized procedure and capture reproducible evidence. Separate task failure, environmental limits and confirmed package defects.
 4. Record the outcome, exact revisions and observed checks. If needed, use the local handoff templates outside a publishable package.

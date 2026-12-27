@@ -2,7 +2,7 @@
 
 ## Objective
 
-Use EngiScrolls reproducibly with an authorized AI agent. GitHub holds identity, signed source, repositories, certificates and collaboration. EngiScrolls certifies signed revisions automatically, publishes the trust that verifies them, and supplies discovery and methodology.
+Use EngiScrolls reproducibly with an authorized AI agent. GitHub holds identity, source, repositories, certificates and collaboration. EngiScrolls certifies exact, authorized revisions automatically, publishes the trust that verifies them, and supplies discovery and methodology.
 
 ## Prerequisites and scope
 

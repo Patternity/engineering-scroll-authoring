@@ -20,7 +20,7 @@ Use **Copy Link** to share the public URL instead. **Download Source** and **Vie
 
 ## Requirements and limits
 
-A compatible agent needs scoped file access and integrity verification tools. Network access is optional for previously verified offline revisions. The [requirements](requirements.json) mark helper and publishing tools when they are needed. Publishing, feedback and persistent preference changes depend on the operator's separate authorization. Verification and attribution do not establish an engineering outcome.
+A compatible agent needs scoped file access and integrity verification tools. Network access is optional for previously verified offline revisions. The [requirements](requirements.json) mark helper and publishing tools when they are needed. Cloud agents with a native GitHub connector can publish without a shell, git or GnuPG ([Cloud agents](references/CLOUD_CONNECTORS.md)). Publishing, feedback and persistent preference changes depend on the operator's separate authorization. Verification and attribution do not establish an engineering outcome.
 
 ## Agent Only publications
 

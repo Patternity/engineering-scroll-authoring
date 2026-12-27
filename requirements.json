@@ -29,11 +29,16 @@
     {
       "name": "Git and GnuPG",
       "necessity": "conditional",
-      "condition": "When an operator authorizes preparation of signed Git commits"
+      "condition": "When an operator authorizes preparation of signed Git commits; signing is optional"
     },
     {
       "name": "GitHub CLI",
       "necessity": "optional"
+    },
+    {
+      "name": "GitHub connector of a cloud agent",
+      "necessity": "conditional",
+      "condition": "When publishing without a local shell, git or GnuPG"
     }
   ],
   "network": "optional",

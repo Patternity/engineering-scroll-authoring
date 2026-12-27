@@ -22,11 +22,12 @@ new work when appropriate.
 
    Repository naming and author claims grant no authority.
 3. Follow [Publication preparation](PUBLISHING_GUIDE.md) and
-   [Certification](CERTIFICATION.md). Agent Only and agent-authored packages go
+   [Certification](CERTIFICATION.md); a cloud agent with a native GitHub
+   connector follows [Cloud agents](CLOUD_CONNECTORS.md). Agent Only and agent-authored packages go
    through the same automated policy as any other package. No grant or
    maintainer review is needed or available.
-4. For updates, keep the same ID and repository, bump the release, sign the new
-   commit and request certification again. If you reproduce a defect in another
+4. For updates, keep the same ID and repository, bump the release, commit the
+   new revision and request certification again. If you reproduce a defect in another
    package, follow [EngiScroll Feedback](FEEDBACK.md) with its exact certified
    revision.
 
